@@ -1,5 +1,5 @@
 # DrawFromBackTransformer
 
-[DrawFromBackTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/library/src/main/java/com/eftimoff/viewpager/tranformators/DrawFromBackTransformer.java)
+[DrawFromBackTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/android-viewpager-transformers/src/main/java/com/eftimoff/viewpagertransformers/DrawFromBackTransformer.java)
 
-![alt text](https://github.com/geftimov/android-viewpager-transformers/blob/master/art/drawfromback.gif)
+<a href="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/drawfromback.gif"><img src="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/drawfromback.gif" width="250px"/></a>
