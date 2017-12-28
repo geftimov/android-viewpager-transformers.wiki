@@ -1,5 +1,5 @@
 # ZoomOutSlideTransformer
 
-[ZoomOutSlideTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/library/src/main/java/com/eftimoff/viewpager/tranformators/ZoomOutSlideTransformer.java)
+[ZoomOutSlideTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/android-viewpager-transformers/src/main/java/com/eftimoff/viewpagertransformers/ZoomOutSlideTransformer.java)
 
-![alt text](https://github.com/geftimov/android-viewpager-transformers/blob/master/art/zoomoutslide.gif)
+<a href="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/zoomoutslide.gif"><img src="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/zoomoutslide.gif" width="250px"/></a>
