@@ -1,5 +1,5 @@
 # FlipVerticalTransformer
 
-[FlipVerticalTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/library/src/main/java/com/eftimoff/viewpager/tranformators/FlipVerticalTransformer.java)
+[FlipVerticalTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/android-viewpager-transformers/src/main/java/com/eftimoff/viewpagertransformers/FlipVerticalTransformer.java)
 
-![alt text](https://github.com/geftimov/android-viewpager-transformers/blob/master/art/flipvert.gif)
+<a href="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/flipvert.gif"><img src="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/flipvert.gif" width="250px"/></a>
