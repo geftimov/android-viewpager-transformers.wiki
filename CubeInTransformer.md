@@ -1,5 +1,5 @@
 # CubeInTransformer
 
-[CubeInTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/library/src/main/java/com/eftimoff/viewpager/tranformators/CubeInTransformer.java)
+[CubeInTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/android-viewpager-transformers/src/main/java/com/eftimoff/viewpagertransformers/CubeInTransformer.java)
 
-![alt text](https://github.com/geftimov/android-viewpager-transformers/blob/master/art/cubein.gif)
+<a href="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/cubein.gif"><img src="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/cubein.gif" width="250px"/></a>
