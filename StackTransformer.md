@@ -1,5 +1,5 @@
 # StackTransformer
 
-[StackTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/library/src/main/java/com/eftimoff/viewpager/tranformators/StackTransformer.java)
+[StackTransformer](https://github.com/geftimov/android-viewpager-transformers/blob/master/android-viewpager-transformers/src/main/java/com/eftimoff/viewpagertransformers/StackTransformer.java)
 
-![alt text](https://github.com/geftimov/android-viewpager-transformers/blob/master/art/stack.gif)
+<a href="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/stack.gif"><img src="https://github.com/geftimov/android-viewpager-transformers/blob/master/art/stack.gif" width="250px"/></a>
